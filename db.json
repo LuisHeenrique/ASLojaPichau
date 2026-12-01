@@ -1,0 +1,94 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Placa de Vídeo RTX 4070 Super 12GB",
+      "descricao": "Placa de vídeo GeForce RTX 4070 Super 12GB GDDR6X com tecnologia DLSS 3, Ray Tracing em tempo real e refrigeração avançada de triplo fan para jogos em 1440p e 4K.",
+      "preco": 4199.99,
+      "imagem": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=800&q=80",
+      "estoque": 5,
+      "categoria": "Hardware"
+    },
+    {
+      "id": 2,
+      "nome": "Processador AMD Ryzen 7 7800X3D",
+      "descricao": "Processador gamer definitivo AM5 com tecnologia 3D V-Cache, 8 núcleos, 16 threads, clock turbo até 5.0GHz e 96MB de cache L3 para máximo FPS em jogos competitivos.",
+      "preco": 2799.00,
+      "imagem": "https://images.unsplash.com/photo-1555680202-c86f0e12f086?auto=format&fit=crop&w=800&q=80",
+      "estoque": 8,
+      "categoria": "Hardware"
+    },
+    {
+      "id": 3,
+      "nome": "Monitor Gamer Curvo 27\" 240Hz 1ms",
+      "descricao": "Monitor Gamer 27 polegadas Full HD com painel curvo 1500R, taxa de atualização de 240Hz, tempo de resposta de 1ms MPRT, compatível com FreeSync e G-Sync.",
+      "preco": 1499.90,
+      "imagem": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=800&q=80",
+      "estoque": 2,
+      "categoria": "Monitores"
+    },
+    {
+      "id": 4,
+      "nome": "Placa de Vídeo RTX 4090 24GB",
+      "descricao": "O ápice do desempenho gamer e renderização profissional. Arquitetura Ada Lovelace, 24GB de memória GDDR6X e potência brutal para rodar tudo no ultra em 4K nativo.",
+      "preco": 13999.00,
+      "imagem": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=800&q=80",
+      "estoque": 0,
+      "categoria": "Hardware"
+    },
+    {
+      "id": 5,
+      "nome": "Teclado Mecânico RGB Switch Red",
+      "descricao": "Teclado mecânico compacto ABNT2 com iluminação RGB personalizável por tecla, switches mecânicos lineares Red de alta precisão e estrutura em alumínio escovado.",
+      "preco": 299.90,
+      "imagem": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=800&q=80",
+      "estoque": 15,
+      "categoria": "Periféricos"
+    },
+    {
+      "id": 6,
+      "nome": "Mouse Gamer Sem Fio 26000 DPI Ultra Leve",
+      "descricao": "Mouse gamer ultraleve de apenas 55g, sensor óptico de 26.000 DPI, conexão wireless 2.4GHz sem atraso e bateria de até 80 horas de autonomia contínua.",
+      "preco": 239.90,
+      "imagem": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=800&q=80",
+      "estoque": 1,
+      "categoria": "Periféricos"
+    },
+    {
+      "id": 7,
+      "nome": "SSD M.2 NVMe 2TB PCIe 4.0 7400MB/s",
+      "descricao": "Armazenamento ultrarrápido NVMe M.2 2280 PCIe Gen 4x4 com velocidades sequenciais de leitura até 7400MB/s e gravação até 6500MB/s com dissipador térmico.",
+      "preco": 789.90,
+      "imagem": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=800&q=80",
+      "estoque": 12,
+      "categoria": "Armazenamento"
+    },
+    {
+      "id": 8,
+      "nome": "Water Cooler 360mm ARGB Alto Desempenho",
+      "descricao": "Sistema de refrigeração líquida com radiador de 360mm, 3 ventoinhas PWM ARGB de alto fluxo de ar, bomba silenciosa e compatibilidade com sockets Intel e AMD.",
+      "preco": 549.90,
+      "imagem": "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&w=800&q=80",
+      "estoque": 6,
+      "categoria": "Refrigeração"
+    },
+    {
+      "id": 9,
+      "nome": "Gabinete Gamer Aquário Vidro Temperado",
+      "descricao": "Gabinete gamer com design panorâmico aquário sem coluna frontal, painéis em vidro temperado, suporte para até 10 fans de 120mm e placas de vídeo até 410mm.",
+      "preco": 389.90,
+      "imagem": "https://images.unsplash.com/photo-1547082299-de196ea013d6?auto=format&fit=crop&w=800&q=80",
+      "estoque": 7,
+      "categoria": "Gabinetes"
+    },
+    {
+      "id": 10,
+      "nome": "Fonte 850W 80 Plus Gold Modular",
+      "descricao": "Fonte de alimentação 850W com certificação 80 Plus Gold, cabeamento 100% modular, capacitores 100% japoneses e conector nativo PCIe 5.0 12VHPWR.",
+      "preco": 689.90,
+      "imagem": "https://images.unsplash.com/photo-1562976540-1502c2145186?auto=format&fit=crop&w=800&q=80",
+      "estoque": 4,
+      "categoria": "Hardware"
+    }
+  ]
+}
